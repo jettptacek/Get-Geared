@@ -25,7 +25,7 @@
 #define GG_MAX_MITIGATION  75    /* cap on armor/resist % reduction */
 #define GG_MAX_EVASION     75    /* cap on evasion % */
 #define GG_MAX_SKILLS      6
-#define GG_MAX_MORE        4
+#define GG_MAX_MORE        5    /* up to 5 Support Gems per skill (design cap) */
 
 typedef enum {
     GG_PHYS = 0, GG_FIRE, GG_COLD, GG_LIGHT, GG_NTYPES

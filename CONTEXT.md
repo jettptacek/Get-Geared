@@ -28,6 +28,18 @@ _Avoid_: equipment (as a synonym), item (too broad — Gems are also items).
 An aggregated character value derived from all equipped Gear (e.g. life, attack/spell damage, a resistance, crit chance, cooldown rate). Skill Gems read Stats to compute what they do. The single bridge between Gear and Skills.
 _Avoid_: attribute, property.
 
+**Base Item**:
+The un-affixed template a piece of Gear is built on (e.g. "Plate Vest", "Driftwood Wand"). Defines the slot, the Implicit(s), and the Attribute requirement. Crafting and loot add Affixes on top of a Base Item.
+_Avoid_: base type (ok informally), template.
+
+**Implicit**:
+A Stat the Base Item always grants regardless of rarity or Affixes (e.g. a Plate Vest's base Armor). Not a Prefix or Suffix, and not removed by crafting.
+_Avoid_: innate, base stat (ambiguous).
+
+**Item Level**:
+The power tier at which a drop or craft rolls — gates which Affix tiers can appear. Higher Item Level → access to stronger Affixes. (All tier-1 in v1.)
+_Avoid_: character level (there is none — see [[build-environment]]), ilvl in prose.
+
 **Skill Gem**:
 An active ability placed in the skill panel (not in Gear, PoE2-style). Fires on its own cooldown each Beat, computing its effect from the character's Stats. The only thing that drives the player's side of the timeline.
 _Avoid_: ability, spell, active (as a noun).

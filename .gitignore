@@ -4,3 +4,8 @@
 # Editor / OS cruft
 .DS_Store
 *.swp
+
+# Compiled test binaries
+/core/core_test
+/engine/combat_test
+/engine/combat_demo
